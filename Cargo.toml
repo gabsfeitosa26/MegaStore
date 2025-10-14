@@ -1,0 +1,17 @@
+[package]
+name = "megastore_search_rust"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+rayon = "1.7"           # paralelismo para indexação
+regex = "1.7"           # normalização simples
+petgraph = "0.7"        # grafos para recomendação
+fnv = "1.0"             # fast hash map option (opcional)
+anyhow = "1.0"          # erros convenientes
+
+[dev-dependencies]
+tempfile = "3.6"
+criterion = "0.4" 

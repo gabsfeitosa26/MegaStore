@@ -1,0 +1,1 @@
+C:\Users\FeitosaBastos\megastore_search_rust\target\debug\megastore_search_rust.exe: C:\Users\FeitosaBastos\megastore_search_rust\src\indexer.rs C:\Users\FeitosaBastos\megastore_search_rust\src\main.rs C:\Users\FeitosaBastos\megastore_search_rust\src\search.rs

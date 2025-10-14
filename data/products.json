@@ -1,0 +1,5 @@
+[
+    { "id": 1, "name": "Laptop Gamer", "description": "Notebook potente para jogos" },
+    { "id": 2, "name": "Mouse Gamer", "description": "Mouse RGB com alta precisão" },
+    { "id": 3, "name": "Teclado Mecânico", "description": "Teclado com switches azuis" }
+]
